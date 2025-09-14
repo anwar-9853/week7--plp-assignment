@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS & JavaScript Interactive Experience</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Bringing Web Pages to Life</h1>
+        <p>CSS3 Animations + JavaScript Functions</p>
+    </header>
+    
+    <main>
+        <!-- Part 1: CSS Animations -->
+        <section id="css-animations">
+            <h2>CSS3 Transitions and Animations</h2>
+            
+            <div class="animation-examples">
+                <div class="example">
+                    <h3>Button Hover Effects</h3>
+                    <button class="btn-hover-effect">Hover Me</button>
+                </div>
+                
+                <div class="example">
+                    <h3>Continuous Animation</h3>
+                    <div class="continuous-animation">✨</div>
+                </div>
+                
+                <div class="example">
+                    <h3>Transform on Hover</h3>
+                    <div class="transform-box">Hover Me</div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Part 2: JavaScript Functions -->
+        <section id="js-functions">
+            <h2>JavaScript Functions</h2>
+            
+            <div class="function-examples">
+                <div class="example">
+                    <h3>Calculate Area</h3>
+                    <input type="number" id="length-input" placeholder="Enter length">
+                    <input type="number" id="width-input" placeholder="Enter width">
+                    <button id="calculate-btn">Calculate Area</button>
+                    <p id="area-result"></p>
+                </div>
+                
+                <div class="example">
+                    <h3>String Manipulation</h3>
+                    <input type="text" id="text-input" placeholder="Enter text">
+                    <button id="reverse-btn">Reverse Text</button>
+                    <p id="text-result"></p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Part 3: Combined CSS & JavaScript -->
+        <section id="combined">
+            <h2>Combining CSS Animations with JavaScript</h2>
+            
+            <div class="combined-examples">
+                <div class="example">
+                    <h3>Animated Box</h3>
+                    <button id="animate-box-btn">Animate Box</button>
+                    <button id="reset-box-btn">Reset Box</button>
+                    <div id="animated-box"></div>
+                </div>
+                
+                <div class="example">
+                    <h3>Card Flip</h3>
+                    <div class="card-container">
+                        <div class="card" id="flip-card">
+                            <div class="card-front">Front</div>
+                            <div class="card-back">Back</div>
+                        </div>
+                    </div>
+                    <button id="flip-card-btn">Flip Card</button>
+                </div>
+                
+                <div class="example">
+                    <h3>Popup Modal</h3>
+                    <button id="open-modal-btn">Open Modal</button>
+                    <div class="modal" id="demo-modal">
+                        <div class="modal-content">
+                            <span class="close-modal">&times;</span>
+                            <h3>Hello from the modal!</h3>
+                            <p>This modal appears with a CSS animation triggered by JavaScript.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <p>Interactive Web Experience - CSS & JavaScript</p>
+    </footer>
+
+    <script src="scrpt.js"></script>
+</body>
+</html>
